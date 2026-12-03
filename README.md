@@ -13,13 +13,20 @@
 
 | 프로젝트 | 설명 |
 | --- | --- |
-| [cpu-bench](https://github.com/song-circle/devlog-kr/tree/main/cpu-bench) | 내 PC가 제 성능을 내는지, 왜 그런지까지 알려 주는 Windows용 진단형 CPU 벤치마크 (C/C++) |
-| [AI Office](https://github.com/song-circle/devlog-kr/tree/main/ai-office) | AI 팀(PM·개발·QA)이 코드를 고치고 테스트로 검증한 뒤 승인해야만 반영되는 도구 (Go) |
+| [odoo-mfg-erp](https://github.com/song-circle/odoo-mfg-erp) | 전자부품 제조업을 가정한 Odoo 19 ERP 커스터마이징: 납기·여신·채권 모듈, BOM 모든 단계의 날짜별 자재 소요 계획, 옛 ERP 데이터 이관과 정합성 검증 (Python, PostgreSQL) |
+| [코드반장](https://github.com/song-circle/devlog-kr/tree/main/codebanjang) | AI 팀(PM·개발·QA)이 코드를 고치고 테스트로 검증한 뒤 승인해야만 반영되는 Windows 앱. 비개발자용 쉬운 화면 포함 (Go) |
+| [내 세금 한눈에](https://github.com/song-circle/tax_app) | 놓친 세금 공제를 찾고 낼 돈·돌려받을 돈을 한곳에서 보는 웹·폰 앱. 서버 없이 자료는 내 기기에만 (TypeScript) |
+| [찐후기 필터](https://github.com/song-circle/devlog-kr/tree/main/jjin-review) | 블로그 검색 결과에 협찬 표기가 있는 글인지 배지로 보여 주는 크롬 확장 (JavaScript) |
 | [agent-workbench](https://github.com/song-circle/agent-workbench) | Claude Code 스킬·MCP 서버·훅을 실제로 만들어 보는 영어 채널 코드 |
-| [tax_app](https://github.com/song-circle/tax_app) | 홈택스·위택스 세금 정보를 모아 AI로 환급·기한을 분석하는 웹앱 (TypeScript) |
+
+#### 그 밖의 프로젝트
+
+| 프로젝트 | 설명 |
+| --- | --- |
+| [cpu-bench](https://github.com/song-circle/devlog-kr/tree/main/cpu-bench) | 내 PC가 제 성능을 내는지, 왜 그런지까지 알려 주는 Windows용 진단형 CPU 벤치마크 (C/C++) · 0.9.0 배포, 버그 수정만 |
 | [sql-genius](https://github.com/song-circle/sql-genius) | 자연어 → SQL 생성과 쿼리 최적화 (Go, LLM) |
 | [game-prototype](https://github.com/song-circle/game-prototype) | 멀티 종목 스포츠 커리어 시뮬레이션 프로토타입 (TypeScript) |
 
 #### 주로 쓰는 기술
 
-Go · Node.js · TypeScript · PHP · Java · Python · MySQL · Kafka · Redis · C/C++ · C#/Unity · Jenkins · LLM API · Claude Code/MCP
+Go · Node.js · TypeScript · PHP · Java · Python · Odoo · PostgreSQL · MySQL · Kafka · Redis · C/C++ · C#/Unity · Jenkins · LLM API · Claude Code/MCP
